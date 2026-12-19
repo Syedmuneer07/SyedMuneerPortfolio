@@ -1,0 +1,39 @@
+# Dependencies and build output
+node_modules/
+/dist/
+/dist-ssr/
+.vite/
+*.tsbuildinfo
+.eslintcache
+
+# Local environment and credentials
+.env*
+!.env.example
+*.local
+*.key
+*.pem
+
+# Vitest and Playwright
+/coverage/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Local tooling, deployment state and generated archives
+/.work/
+/.netlify/
+/.vercel/
+/portfolio-*.zip
+*.log
+
+# Editor and operating system files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
