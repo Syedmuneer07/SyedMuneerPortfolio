@@ -2,7 +2,7 @@
 
 I’m a MERN developer based in Bengaluru. I build React interfaces, Node.js APIs and cloud applications. This portfolio brings together five projects and the engineering decisions behind them, from encrypting files in a browser to validating payment webhooks.
 
-[Résumé](public/resume.pdf) · [GitHub](https://github.com/Syedmuneer07) · [LinkedIn](https://www.linkedin.com/in/syed-muneerul-zakireen-476a481b2/) · [Email](mailto:syedmuneerzakk@gmail.com)
+[Résumé](public/resume.pdf) · [GitHub](https://github.com/Syedmuneer07) · [LinkedIn](https://www.linkedin.com/in/syed-muneerul-zakireen-476a481b2/) · [Email](mailto:syedmuneerzakk@gmail.com) [Live].(https://syedmuneerportfolio-sz.onrender.com/)
 
 ![Portfolio homepage with a monochrome particle globe and a marker over Bengaluru](public/share.jpg)
 
